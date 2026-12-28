@@ -10,6 +10,7 @@ compara ese `N` para saber si hay una versión nueva.
 ## [Sin publicar]
 
 ### Agregado
+- Página web del proyecto (`site/`), publicada con GitHub Pages: qué es, descarga, instalación, límites conocidos y cómo se desarrolla. Con su flujo de publicación y pruebas.
 - Pruebas en Python de los scripts de compilación y de las reglas de publicación (`tests/`), que ahora corren en cada push.
 - `CHANGELOG.md`, `CONTRIBUTING.md` y `docs/desarrollo.md`.
 

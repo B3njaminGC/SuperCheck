@@ -27,10 +27,11 @@ lib/
     ├── auth/, family/           # login y miembros: solo para el modo con cuenta (experimental)
     └── ...
 test/                            # pruebas de Flutter (lógica y recorridos de pantalla)
-tests/                           # pruebas en Python de los scripts de tools/ y del flujo de publicación
+tests/                           # pruebas en Python de los scripts de tools/, del flujo de publicación y del sitio web
+site/                            # página web (HTML, CSS y un poco de JS, sin dependencias)
 tools/                           # parches de Android, ícono y firma, usados por el flujo de APK
 supabase/migrations/             # SQL del modo con cuenta (experimental)
-.github/workflows/               # ci.yml (verificación) y apk.yml (publicación)
+.github/workflows/               # ci.yml (verificación), apk.yml (publicación del APK) y pages.yml (sitio web)
 ```
 
 Ideas de diseño que conviene conocer:
@@ -73,6 +74,21 @@ flutter run
 
 Los parches agregan los permisos (internet, cámara, instalar actualizaciones), el nombre visible y
 desactivan R8, que con la cámara activa rompía el escáner.
+
+## Sitio web
+
+La página `https://b3njamingc.github.io/SuperCheck/` sale de la carpeta `site/`: un HTML, un CSS y un
+script chico que consulta la última release para mostrar el número de versión (si la consulta falla,
+la página funciona igual). No hay compilación ni dependencias externas.
+
+- **Verla en tu compu:** `python3 -m http.server -d site 8000` y abrir `http://localhost:8000`.
+- **Publicarla:** el flujo `pages.yml` ("Sitio web") la sube a GitHub Pages cada vez que cambia
+  `site/` en `main`, o a mano desde *Actions → Sitio web → Run workflow*.
+- **Una sola vez:** en *Settings → Pages → Build and deployment → Source*, elegir **GitHub Actions**.
+- **Pruebas:** `tests/test_site.py` revisa que no haya enlaces internos rotos, que el botón de
+  descarga apunte al `SuperCheck.apk` que publica el flujo de releases y que la página siga
+  declarando el uso de Claude. Si agregás capturas de pantalla reales, ponelas en `site/img/` con
+  su texto `alt`.
 
 ## Cómo sacar una versión
 
