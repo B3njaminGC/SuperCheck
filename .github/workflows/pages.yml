@@ -1,0 +1,39 @@
+# Publica la carpeta site/ como página web en GitHub Pages
+# (https://b3njamingc.github.io/SuperCheck/). Se actualiza sola cuando cambia site/
+# en la rama main, o a mano desde Actions -> "Sitio web" -> Run workflow.
+#
+# Requiere, una sola vez: Settings -> Pages -> Source: "GitHub Actions".
+name: Sitio web
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Una publicación a la vez; si llega otra, espera a que termine la anterior.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
