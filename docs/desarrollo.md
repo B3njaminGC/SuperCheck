@@ -107,6 +107,23 @@ keytool -genkeypair -keystore supercheck.keystore -storetype PKCS12 -alias super
 base64 -w0 supercheck.keystore   # pegar el resultado en ANDROID_KEYSTORE_BASE64
 ```
 
+## Sitio web
+
+La carpeta `site/` es la página del proyecto (HTML, CSS y un poco de JavaScript, sin dependencias ni
+paso de compilación). Se publica en GitHub Pages: <https://b3njamingc.github.io/SuperCheck/>.
+
+- **Publicación**: el workflow `.github/workflows/pages.yml` sube `site/` cada vez que cambia en
+  `main`. Hay que activarlo una sola vez en *Settings → Pages → Build and deployment → Source:
+  GitHub Actions*.
+- **Versión y enlace de descarga**: `site/app.js` consulta la API pública de GitHub para mostrar la
+  última versión y su tamaño. Si falla, los botones siguen apuntando a
+  `releases/latest/download/SuperCheck.apk`, así que la página no depende de actualizarse a mano
+  con cada release.
+- **Probarla en local**: `python -m http.server -d site 8000` y abrir <http://localhost:8000>.
+- **Pruebas**: `tests/test_site.py` revisa que existan los archivos enlazados, los metadatos, los
+  botones de descarga y que no se cuelen recursos externos ni rastreadores.
+- Los textos salen del README: si cambia lo que la app hace o no hace, hay que cambiarlo en los dos.
+
 ## Qué no cubren las pruebas automáticas
 
 La cámara real y el escáner en la góndola, la cámara y la galería para fotos de productos, el

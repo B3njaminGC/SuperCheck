@@ -10,6 +10,7 @@ compara ese `N` para saber si hay una versión nueva.
 ## [Sin publicar]
 
 ### Agregado
+- Sitio web del proyecto (`site/`), publicado en GitHub Pages con el workflow `pages.yml`, y sus pruebas (`tests/test_site.py`).
 - Pruebas en Python de los scripts de compilación y de las reglas de publicación (`tests/`), que ahora corren en cada push.
 - `CHANGELOG.md`, `CONTRIBUTING.md` y `docs/desarrollo.md`.
 

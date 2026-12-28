@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SuperCheck: tu lista del súper con fotos y escáner de códigos de barras</title>
+<meta name="description" content="App gratuita para Android: armá tu lista del supermercado con la foto, la marca y el tamaño de cada producto, y escaneá el código de barras para comprobar que llevás el correcto. Sin cuenta y sin anuncios.">
+<meta name="theme-color" content="#1E88E5">
+<link rel="canonical" href="https://b3njamingc.github.io/SuperCheck/">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="SuperCheck">
+<meta property="og:title" content="SuperCheck: tu lista del súper con fotos y escáner">
+<meta property="og:description" content="Armá la lista con foto, marca y tamaño. En el súper, escaneá el código de barras y comprobá que es el producto correcto. Gratis, sin cuenta, solo Android.">
+<meta property="og:url" content="https://b3njamingc.github.io/SuperCheck/">
+<meta property="og:image" content="https://b3njamingc.github.io/SuperCheck/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo de SuperCheck, un carrito de compras con una tilde, y el texto: tu lista del súper con fotos y escáner.">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SuperCheck",
+  "operatingSystem": "Android",
+  "applicationCategory": "ShoppingApplication",
+  "inLanguage": "es-AR",
+  "description": "Lista del supermercado con fotos y escáner de códigos de barras para comprobar que llevás el producto correcto.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ARS" },
+  "downloadUrl": "https://github.com/B3njaminGC/SuperCheck/releases/latest/download/SuperCheck.apk",
+  "license": "https://opensource.org/licenses/MIT"
+}
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio" aria-label="SuperCheck, ir al inicio">
+      <img src="img/icon-192.png" width="36" height="36" alt="">
+      <span>SuperCheck</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#que-hace">Qué hace</a>
+      <a href="#como-se-usa">Cómo se usa</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="nav-gh" href="https://github.com/B3njaminGC/SuperCheck">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ====== INICIO ====== -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <p class="eyebrow">App gratuita para Android</p>
+      <h1>Tu lista del súper, con fotos.<br><span>Y un escáner que te dice si agarraste el correcto.</span></h1>
+      <p class="lead">Armás la lista en casa con la foto, la marca y el tamaño de cada producto. En la góndola, escaneás el código de barras y SuperCheck comprueba que sea el que buscabas.</p>
+
+      <div class="cta">
+        <a class="btn btn-primary" id="dl" href="https://github.com/B3njaminGC/SuperCheck/releases/latest/download/SuperCheck.apk">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1ZM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2Z"/></svg>
+          Descargar para Android
+        </a>
+        <a class="btn btn-ghost" href="#instalar">Cómo instalarla</a>
+      </div>
+      <p class="meta" id="dl-meta">Última versión en GitHub Releases · archivo APK</p>
+      <ul class="chips" aria-label="Resumen">
+        <li>Sin cuenta</li><li>Sin anuncios</li><li>Código abierto (MIT)</li><li>Solo Android</li>
+      </ul>
+    </div>
+
+    <figure class="ticket-wrap">
+      <div class="ticket" aria-hidden="true">
+        <div class="ticket-head"><span>LISTA DEL SÚPER</span><span>3 de 5</span></div>
+        <ul>
+          <li class="done" style="--d:.5s"><i>🥛</i><b>Leche entera</b><em>1 L</em></li>
+          <li class="done" style="--d:1.1s"><i>🍝</i><b>Fideos tirabuzón</b><em>500 g</em></li>
+          <li class="done" style="--d:1.7s"><i>🫒</i><b>Aceite de girasol</b><em>900 ml</em></li>
+          <li><i>🍅</i><b>Tomates</b><em>producto propio</em></li>
+          <li><i>🧴</i><b>Detergente</b><em>750 ml</em></li>
+        </ul>
+        <div class="scan">
+          <div class="scan-bar"><span></span></div>
+          <p><strong>Es el producto de tu lista</strong></p>
+        </div>
+      </div>
+      <figcaption>Ilustración del flujo, no es una captura de pantalla.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ====== QUÉ HACE ====== -->
+<section id="que-hace" class="sec">
+  <div class="wrap">
+    <h2>Qué puede hacer</h2>
+    <p class="sec-lead">Está pensada para una cosa: que vayas al súper, compres lo que tenías en la lista y no te vuelvas con el paquete equivocado.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Listas con fotos</h3>
+        <p>Buscás el producto por nombre y elegís la marca y el tamaño exactos. Mientras comprás, lo tocás para tacharlo.</p>
+      </article>
+      <article class="card">
+        <h3>Escáner de código de barras</h3>
+        <p>Confirma si lo que agarraste es lo de tu lista. Si el paquete es de otro tamaño, te sugiere cuántas unidades llevar para completar lo que necesitás.</p>
+      </article>
+      <article class="card">
+        <h3>Productos propios</h3>
+        <p>Si algo no aparece, o no tiene código de barras como la verdura, lo creás con tu propia foto.</p>
+      </article>
+      <article class="card">
+        <h3>Favoritos</h3>
+        <p>Marcás con la estrella lo que comprás siempre y aparece primero cuando buscás.</p>
+      </article>
+      <article class="card">
+        <h3>Historial y compra pendiente</h3>
+        <p>Al terminar, la lista queda guardada y la reutilizás con un toque. Si no conseguiste todo, lo comprado va al historial y la lista queda con lo que falta, marcada como pendiente.</p>
+      </article>
+      <article class="card">
+        <h3>Enviar una copia</h3>
+        <p>Mandás la lista por WhatsApp u otra app. Quien la recibe la importa pegando el mensaje.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====== CÓMO SE USA ====== -->
+<section id="como-se-usa" class="sec sec-alt">
+  <div class="wrap">
+    <h2>Cómo se usa</h2>
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <div><h3>Armá la lista en casa</h3>
+        <p>Buscá cada producto con su foto, marca y tamaño, y sumalo. Si no está, lo creás con tu foto.</p></div>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <div><h3>Escaneá en la góndola</h3>
+        <p>Apuntá la cámara al código de barras. SuperCheck te dice si es el producto que buscabas y, si el tamaño cambia, cuántos llevar.</p></div>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <div><h3>Finalizá y reutilizá</h3>
+        <p>La lista queda en el historial para repetirla con un toque. Lo que no conseguiste queda como pendiente.</p></div>
+      </li>
+    </ol>
+    <p class="note">La app trae una bienvenida la primera vez y una guía integrada (ícono <strong>?</strong>).</p>
+  </div>
+</section>
+
+<!-- ====== QUÉ NO ES ====== -->
+<section id="no-es" class="sec">
+  <div class="wrap">
+    <h2>Qué no es</h2>
+    <p class="sec-lead">Mejor decirlo de entrada.</p>
+    <ul class="nots">
+      <li><strong>No es una tienda ni un comparador de precios.</strong> No muestra precios.</li>
+      <li><strong>No es una app oficial</strong> de Open Food Facts ni de ningún supermercado.</li>
+      <li><strong>No sincroniza listas en vivo</strong> entre teléfonos. Enviar una copia es solo eso, una copia.</li>
+      <li><strong>No hay versión para iPhone</strong> y no está en Google Play.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ====== INSTALAR ====== -->
+<section id="instalar" class="sec sec-blue">
+  <div class="wrap">
+    <h2>Instalala en tu Android</h2>
+    <ol class="install">
+      <li>Desde tu celular, tocá <strong>Descargar para Android</strong> (o entrá a <a href="https://github.com/B3njaminGC/SuperCheck/releases/latest">Releases</a> y tocá <strong>SuperCheck.apk</strong>).</li>
+      <li>Abrí el archivo descargado. Si Android avisa que bloquea instalar apps de esta fuente, tocá <strong>Configuración</strong> y activá <strong>Permitir de esta fuente</strong>.</li>
+      <li>Si Play Protect avisa de una app “no verificada”, tocá <strong>Instalar de todos modos</strong>: la app no viene de la tienda de Google.</li>
+      <li>Abrí SuperCheck. La primera vez que escanees, Android te pide permiso para la cámara.</li>
+    </ol>
+    <div class="cta">
+      <a class="btn btn-light" id="dl2" href="https://github.com/B3njaminGC/SuperCheck/releases/latest/download/SuperCheck.apk">Descargar el APK</a>
+      <a class="btn btn-outline" href="https://github.com/B3njaminGC/SuperCheck/releases">Ver todas las versiones</a>
+    </div>
+    <p class="warn"><strong>Para actualizar,</strong> la app avisa cuando hay una versión nueva y la baja ella sola. Si falla, instalá el APK nuevo <em>encima</em>: las listas se conservan. <strong>No desinstales antes</strong>, porque borrarías las listas.</p>
+  </div>
+</section>
+
+<!-- ====== DATOS ====== -->
+<section id="datos" class="sec">
+  <div class="wrap two">
+    <div>
+      <h2>Tus datos, en tu teléfono</h2>
+      <p>Las listas se guardan <strong>solo en tu teléfono</strong>. No hay cuenta ni servidor propio.</p>
+      <p>La app consulta <a href="https://world.openfoodfacts.org">Open Food Facts</a> (y sus bases hermanas, para limpieza e higiene) para buscar productos, y GitHub para saber si hay una versión nueva. No recopila datos personales.</p>
+      <p>La contracara: no hay copia de seguridad ni sincronización, y <strong>desinstalar la app borra las listas</strong>.</p>
+    </div>
+    <div class="box">
+      <h3>Y esta página</h3>
+      <p>No usa cookies ni rastreadores, ni tipografías externas. Lo único que consulta es la API pública de GitHub desde tu navegador, para mostrarte cuál es la última versión.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== LIMITACIONES ====== -->
+<section id="limites" class="sec sec-alt">
+  <div class="wrap">
+    <h2>Limitaciones conocidas</h2>
+    <ul class="limits">
+      <li><strong>Los datos de productos son colaborativos.</strong> La cobertura de productos argentinos es parcial: pueden faltar productos o fotos, y los nombres, marcas o envases pueden estar desactualizados (por ejemplo, tras un rediseño reciente).</li>
+      <li><strong>Buscar y escanear necesitan internet.</strong> Las listas ya armadas se ven sin conexión. Esos servicios gratuitos limitan las consultas: a veces la búsqueda falla por saturación y hay que reintentar.</li>
+      <li><strong>Tus productos y fotos propias no viajan</strong> con las copias de listas que enviás.</li>
+      <li><strong>El escáner depende de la cámara y de la luz.</strong> Se probó en pocos teléfonos: si te falla con alguno, avisanos.</li>
+      <li><strong>La actualización dentro de la app depende de Android.</strong> Algunos equipos pueden pedir pasos extra; en ese caso se instala a mano desde Releases.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ====== PREGUNTAS ====== -->
+<section id="preguntas" class="sec">
+  <div class="wrap narrow">
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Cuesta algo?</summary>
+      <p>No. Es gratis, sin cuenta y sin anuncios.</p>
+    </details>
+    <details>
+      <summary>¿Por qué Android avisa que la app no es segura o no está verificada?</summary>
+      <p>Porque no se instala desde Google Play, sino desde un archivo que bajás de GitHub. Android avisa en esos casos. El código es abierto y lo podés leer en el <a href="https://github.com/B3njaminGC/SuperCheck">repositorio</a>.</p>
+    </details>
+    <details>
+      <summary>¿Hay versión para iPhone o está en Google Play?</summary>
+      <p>No hay versión para iPhone y por ahora no está en Google Play. Se instala desde la sección Releases de GitHub.</p>
+    </details>
+    <details>
+      <summary>¿Funciona sin internet?</summary>
+      <p>Las listas ya armadas se ven sin conexión. Buscar productos y escanear códigos necesitan internet.</p>
+    </details>
+    <details>
+      <summary>No aparece un producto o tiene un dato equivocado. ¿Qué hago?</summary>
+      <p>Los datos vienen de Open Food Facts, una base abierta y colaborativa. Podés crear el producto en SuperCheck con tu propia foto, o corregirlo en Open Food Facts y se va a ver en la app.</p>
+    </details>
+    <details>
+      <summary>¿Puedo pasarle mi lista a otra persona?</summary>
+      <p>Sí: <strong>Enviar copia</strong> la manda por WhatsApp u otra app, y quien la recibe la importa pegando el mensaje. No es una lista compartida en vivo, y los productos y fotos propias no viajan.</p>
+    </details>
+    <details>
+      <summary>¿Pierdo las listas si actualizo la app?</summary>
+      <p>No, si instalás la versión nueva encima de la anterior. Si desinstalás antes, se borran.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ====== OPINIONES ====== -->
+<section id="opiniones" class="sec sec-alt">
+  <div class="wrap two">
+    <div>
+      <h2>Opiniones y errores</h2>
+      <p>Si algo no anda o se te ocurre una mejora, contanos. No hace falta cuenta para usar el formulario; también podés abrir un issue en GitHub.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfiamKhFf6ihGTKJTh6bf4VJarRt_sqiqk5viALKzsQwnfYog/viewform">Abrir el formulario</a>
+        <a class="btn btn-ghost" href="https://github.com/B3njaminGC/SuperCheck/issues/new/choose">Abrir un issue</a>
+      </div>
+      <p class="note">Dentro de la app: ícono <strong>?</strong> → <em>Opinar o reportar un error</em>.</p>
+    </div>
+    <div class="box" id="ia">
+      <h3>Hecha con ayuda de IA</h3>
+      <p>SuperCheck se desarrolla <strong>con ayuda de Claude</strong>, un asistente de inteligencia artificial de Anthropic que escribe gran parte del código. No se oculta: los commits llevan la línea <code>Co-Authored-By: Claude</code>.</p>
+      <p>El autor decide qué hace la app, la prueba a mano en un teléfono Android y resuelve qué se publica. Cada cambio pasa por pruebas automáticas en GitHub Actions.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src="img/icon-192.png" width="32" height="32" alt="">
+      <strong>SuperCheck</strong>
+    </div>
+    <p>El código está bajo licencia <a href="https://github.com/B3njaminGC/SuperCheck/blob/main/LICENSE">MIT</a>. Los datos y las fotos de productos vienen de <a href="https://world.openfoodfacts.org">Open Food Facts</a> (datos bajo licencia ODbL, imágenes bajo CC BY-SA). SuperCheck no es una app oficial de Open Food Facts ni de ningún supermercado.</p>
+    <p class="links">
+      <a href="https://github.com/B3njaminGC/SuperCheck">Código</a>
+      <a href="https://github.com/B3njaminGC/SuperCheck/releases">Versiones</a>
+      <a href="https://github.com/B3njaminGC/SuperCheck/blob/main/CHANGELOG.md">Historial de cambios</a>
+      <a href="https://github.com/B3njaminGC/SuperCheck/blob/main/CONTRIBUTING.md">Cómo colaborar</a>
+    </p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
